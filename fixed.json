@@ -4655,6 +4655,9 @@
             "x-client-original-format": "email"
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -4663,6 +4666,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -4720,6 +4726,9 @@
             "example": "1234"
           },
           "portRequestId": {
+            "examples": [
+              "123abc"
+            ],
             "type": [
               "null",
               "string"
@@ -4728,6 +4737,9 @@
             "example": "123abc"
           },
           "formattedNumber": {
+            "examples": [
+              "\u002B15555555555"
+            ],
             "type": [
               "null",
               "string"
@@ -4736,6 +4748,9 @@
             "example": "\u002B15555555555"
           },
           "forward": {
+            "examples": [
+              "\u002B15555555555"
+            ],
             "type": [
               "null",
               "string"
@@ -4761,6 +4776,9 @@
             "example": "\u002B15555555555"
           },
           "portingStatus": {
+            "examples": [
+              "completed"
+            ],
             "type": [
               "null",
               "string"
@@ -4769,6 +4787,9 @@
             "example": "completed"
           },
           "symbol": {
+            "examples": [
+              "\uD83C\uDFE1"
+            ],
             "type": [
               "null",
               "string"
@@ -5650,6 +5671,9 @@
             "x-client-original-format": "uri"
           },
           "externalId": {
+            "examples": [
+              "664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -5942,6 +5966,9 @@
         "type": "object",
         "properties": {
           "externalId": {
+            "examples": [
+              "664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -5952,6 +5979,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "source": {
+            "examples": [
+              "public-api"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -5962,6 +5992,9 @@
             "example": "public-api"
           },
           "sourceUrl": {
+            "examples": [
+              "https://openphone.co/contacts/664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 200,
             "minLength": 1,
             "type": [
@@ -6300,6 +6333,9 @@
             "format": "date-time"
           },
           "lastActivityId": {
+            "examples": [
+              "AC123abc"
+            ],
             "pattern": "^AC(.*)$",
             "type": [
               "null",
@@ -6316,6 +6352,9 @@
             "format": "date-time"
           },
           "name": {
+            "examples": [
+              "Chat with customer"
+            ],
             "type": [
               "null",
               "string"
@@ -6490,6 +6529,9 @@
             "format": "date-time"
           },
           "lastActivityId": {
+            "examples": [
+              "AC123abc"
+            ],
             "pattern": "^AC(.*)$",
             "type": [
               "null",
@@ -6506,6 +6548,9 @@
             "format": "date-time"
           },
           "name": {
+            "examples": [
+              "Chat with customer"
+            ],
             "type": [
               "null",
               "string"
@@ -6680,6 +6725,9 @@
             "format": "date-time"
           },
           "lastActivityId": {
+            "examples": [
+              "AC123abc"
+            ],
             "pattern": "^AC(.*)$",
             "type": [
               "null",
@@ -6696,6 +6744,9 @@
             "format": "date-time"
           },
           "name": {
+            "examples": [
+              "Chat with customer"
+            ],
             "type": [
               "null",
               "string"
@@ -6841,8 +6892,8 @@
             "pattern": "^PN(.*)$",
             "type": "string",
             "description": "DEPRECATED, use \u0022from\u0022 instead. Quo phone number ID to send a message from",
-            "example": "OP1232abc",
-            "deprecated": true
+            "deprecated": true,
+            "example": "OP1232abc"
           },
           "from": {
             "$ref": "#/components/schemas/SendMessageV1RequestFrom"
@@ -11541,7 +11592,10 @@
             }
           }
         ],
-        "description": "The unique identifiers of the phone numbers associated with the webhook."
+        "description": "The unique identifiers of the phone numbers associated with the webhook.",
+        "example": [
+          "PN1234"
+        ]
       },
       "CreateMessageWebhookV1201ResponseDataResourceIds": {
         "examples": [
@@ -11578,7 +11632,10 @@
             }
           }
         ],
-        "description": "The unique identifiers of the phone numbers associated with the webhook."
+        "description": "The unique identifiers of the phone numbers associated with the webhook.",
+        "example": [
+          "PN1234"
+        ]
       },
       "CreateCallWebhookV1RequestResourceIds": {
         "examples": [
@@ -11651,7 +11708,10 @@
             }
           }
         ],
-        "description": "The unique identifiers of the phone numbers associated with the webhook."
+        "description": "The unique identifiers of the phone numbers associated with the webhook.",
+        "example": [
+          "PN1234"
+        ]
       },
       "CreateCallSummaryWebhookV1RequestResourceIds": {
         "examples": [
@@ -11688,7 +11748,10 @@
             }
           }
         ],
-        "description": "The unique identifiers of the phone numbers associated with the webhook."
+        "description": "The unique identifiers of the phone numbers associated with the webhook.",
+        "example": [
+          "PN1234"
+        ]
       },
       "CreateCallSummaryWebhookV1201ResponseDataResourceIds": {
         "examples": [
@@ -11725,7 +11788,10 @@
             }
           }
         ],
-        "description": "The unique identifiers of the phone numbers associated with the webhook."
+        "description": "The unique identifiers of the phone numbers associated with the webhook.",
+        "example": [
+          "PN1234"
+        ]
       },
       "CreateCallTranscriptWebhookV1RequestResourceIds": {
         "examples": [
@@ -11798,7 +11864,10 @@
             }
           }
         ],
-        "description": "The unique identifiers of the phone numbers associated with the webhook."
+        "description": "The unique identifiers of the phone numbers associated with the webhook.",
+        "example": [
+          "PN1234"
+        ]
       },
       "ListWebhooksV1200ResponseDataItemAnyOf1": {
         "required": [
@@ -11845,6 +11914,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -11891,6 +11963,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -11964,6 +12039,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12010,6 +12088,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12083,6 +12164,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12129,6 +12213,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12203,6 +12290,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12249,6 +12339,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12323,6 +12416,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12369,6 +12465,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12457,6 +12556,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12503,6 +12605,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12576,6 +12681,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12622,6 +12730,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12695,6 +12806,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12741,6 +12855,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12815,6 +12932,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12861,6 +12981,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -12935,6 +13058,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -12981,6 +13107,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -13356,6 +13485,9 @@
         "type": "object",
         "properties": {
           "duration": {
+            "examples": [
+              60
+            ],
             "type": [
               "null",
               "integer"
@@ -13372,6 +13504,9 @@
             "example": "CRwRVK2qBq"
           },
           "startTime": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -13384,6 +13519,9 @@
             "$ref": "#/components/schemas/GetCallRecordingsV1200ResponseDataItemStatus"
           },
           "type": {
+            "examples": [
+              "audio/mpeg"
+            ],
             "type": [
               "null",
               "string"
@@ -13392,6 +13530,9 @@
             "example": "audio/mpeg"
           },
           "url": {
+            "examples": [
+              "https://examplestorage.com/a643d4d3e1484fcc8b721627284eda5e.mp3"
+            ],
             "type": [
               "null",
               "string"
@@ -13485,6 +13626,9 @@
         "type": "object",
         "properties": {
           "answeredAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -13494,6 +13638,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "answeredBy": {
+            "examples": [
+              "USlHhXmRMz"
+            ],
             "type": [
               "null",
               "string"
@@ -13502,6 +13649,9 @@
             "example": "USlHhXmRMz"
           },
           "initiatedBy": {
+            "examples": [
+              "USlHhXmRMz"
+            ],
             "type": [
               "null",
               "string"
@@ -13516,6 +13666,9 @@
             "$ref": "#/components/schemas/ListCallsV1200ResponseDataItemStatus"
           },
           "completedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -13534,6 +13687,10 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "callRoute": {
+            "examples": [
+              "phone-number",
+              "phone-menu"
+            ],
             "type": [
               "null",
               "string"
@@ -13556,6 +13713,9 @@
             "$ref": "#/components/schemas/GetCallByIdV1200ResponseDataForwardedTo"
           },
           "aiHandled": {
+            "examples": [
+              "ai-agent"
+            ],
             "type": [
               "null",
               "string"
@@ -13604,6 +13764,9 @@
             ]
           },
           "updatedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -13666,6 +13829,9 @@
         "type": "object",
         "properties": {
           "answeredAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -13675,6 +13841,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "answeredBy": {
+            "examples": [
+              "USlHhXmRMz"
+            ],
             "type": [
               "null",
               "string"
@@ -13683,6 +13852,9 @@
             "example": "USlHhXmRMz"
           },
           "initiatedBy": {
+            "examples": [
+              "USlHhXmRMz"
+            ],
             "type": [
               "null",
               "string"
@@ -13697,6 +13869,9 @@
             "$ref": "#/components/schemas/GetCallByIdV1200ResponseDataStatus"
           },
           "completedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -13715,6 +13890,10 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "callRoute": {
+            "examples": [
+              "phone-number",
+              "phone-menu"
+            ],
             "type": [
               "null",
               "string"
@@ -13737,6 +13916,9 @@
             "$ref": "#/components/schemas/GetCallByIdV1200ResponseDataForwardedTo"
           },
           "aiHandled": {
+            "examples": [
+              "ai-agent"
+            ],
             "type": [
               "null",
               "string"
@@ -13785,6 +13967,9 @@
             ]
           },
           "updatedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -14065,6 +14250,9 @@
         "type": "object",
         "properties": {
           "duration": {
+            "examples": [
+              60
+            ],
             "type": [
               "null",
               "integer"
@@ -14082,6 +14270,9 @@
             "example": "VMaaff8f317e0c4e61953b74a5eb42a370"
           },
           "transcript": {
+            "examples": [
+              "Hello, this is a voicemail from John Doe."
+            ],
             "type": [
               "null",
               "string"
@@ -14090,6 +14281,9 @@
             "example": "Hello, this is a voicemail from John Doe."
           },
           "recordingUrl": {
+            "examples": [
+              "https://examplestorage.com/a643d4d3e1484fcc8b721627284eda5e.mp3"
+            ],
             "type": [
               "null",
               "string"
@@ -14259,6 +14453,9 @@
         "type": "object",
         "properties": {
           "company": {
+            "examples": [
+              "Quo"
+            ],
             "type": [
               "null",
               "string"
@@ -14273,6 +14470,9 @@
             }
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -14281,6 +14481,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -14295,6 +14498,9 @@
             }
           },
           "role": {
+            "examples": [
+              "Sales"
+            ],
             "type": [
               "null",
               "string"
@@ -14328,6 +14534,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "externalId": {
+            "examples": [
+              "664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14338,6 +14547,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "source": {
+            "examples": [
+              "public-api"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14348,6 +14560,9 @@
             "example": "public-api"
           },
           "sourceUrl": {
+            "examples": [
+              "https://openphone.co/contacts/664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 200,
             "minLength": 1,
             "type": [
@@ -14460,6 +14675,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "externalId": {
+            "examples": [
+              "664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14470,6 +14688,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "source": {
+            "examples": [
+              "public-api"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14480,6 +14701,9 @@
             "example": "public-api"
           },
           "sourceUrl": {
+            "examples": [
+              "https://openphone.co/contacts/664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 200,
             "minLength": 1,
             "type": [
@@ -14592,6 +14816,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "externalId": {
+            "examples": [
+              "664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14602,6 +14829,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "source": {
+            "examples": [
+              "public-api"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14612,6 +14842,9 @@
             "example": "public-api"
           },
           "sourceUrl": {
+            "examples": [
+              "https://openphone.co/contacts/664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 200,
             "minLength": 1,
             "type": [
@@ -14704,6 +14937,9 @@
         "type": "object",
         "properties": {
           "company": {
+            "examples": [
+              "Quo"
+            ],
             "type": [
               "null",
               "string"
@@ -14718,6 +14954,9 @@
             }
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -14726,6 +14965,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -14740,6 +14982,9 @@
             }
           },
           "role": {
+            "examples": [
+              "Sales"
+            ],
             "type": [
               "null",
               "string"
@@ -14773,6 +15018,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "externalId": {
+            "examples": [
+              "664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14783,6 +15031,9 @@
             "example": "664d0db69fcac7cf2e6ec"
           },
           "source": {
+            "examples": [
+              "public-api"
+            ],
             "maxLength": 75,
             "minLength": 1,
             "type": [
@@ -14793,6 +15044,9 @@
             "example": "public-api"
           },
           "sourceUrl": {
+            "examples": [
+              "https://openphone.co/contacts/664d0db69fcac7cf2e6ec"
+            ],
             "maxLength": 200,
             "minLength": 1,
             "type": [
@@ -14972,6 +15226,9 @@
             "format": "date-time"
           },
           "lastActivityId": {
+            "examples": [
+              "AC123abc"
+            ],
             "pattern": "^AC(.*)$",
             "type": [
               "null",
@@ -14988,6 +15245,9 @@
             "format": "date-time"
           },
           "name": {
+            "examples": [
+              "Chat with customer"
+            ],
             "type": [
               "null",
               "string"
@@ -15258,6 +15518,9 @@
             "example": "Hello, world!"
           },
           "phoneNumberId": {
+            "examples": [
+              "PN123abc"
+            ],
             "pattern": "^PN(.*)$",
             "type": [
               "null",
@@ -15279,6 +15542,9 @@
             "$ref": "#/components/schemas/SendMessageV1202ResponseDataDirection"
           },
           "userId": {
+            "examples": [
+              "US123abc"
+            ],
             "pattern": "^US(.*)$",
             "type": [
               "null",
@@ -15400,6 +15666,9 @@
             "example": "Hello, world!"
           },
           "phoneNumberId": {
+            "examples": [
+              "PN123abc"
+            ],
             "pattern": "^PN(.*)$",
             "type": [
               "null",
@@ -15421,6 +15690,9 @@
             "$ref": "#/components/schemas/ListMessagesV1200ResponseDataItemDirection"
           },
           "userId": {
+            "examples": [
+              "US123abc"
+            ],
             "pattern": "^US(.*)$",
             "type": [
               "null",
@@ -15542,6 +15814,9 @@
             "example": "Hello, world!"
           },
           "phoneNumberId": {
+            "examples": [
+              "PN123abc"
+            ],
             "pattern": "^PN(.*)$",
             "type": [
               "null",
@@ -15563,6 +15838,9 @@
             "$ref": "#/components/schemas/GetMessageByIdV1200ResponseDataDirection"
           },
           "userId": {
+            "examples": [
+              "US123abc"
+            ],
             "pattern": "^US(.*)$",
             "type": [
               "null",
@@ -15717,6 +15995,9 @@
             "example": "1234"
           },
           "portRequestId": {
+            "examples": [
+              "123abc"
+            ],
             "type": [
               "null",
               "string"
@@ -15725,6 +16006,9 @@
             "example": "123abc"
           },
           "formattedNumber": {
+            "examples": [
+              "\u002B15555555555"
+            ],
             "type": [
               "null",
               "string"
@@ -15733,6 +16017,9 @@
             "example": "\u002B15555555555"
           },
           "forward": {
+            "examples": [
+              "\u002B15555555555"
+            ],
             "type": [
               "null",
               "string"
@@ -15758,6 +16045,9 @@
             "example": "\u002B15555555555"
           },
           "portingStatus": {
+            "examples": [
+              "completed"
+            ],
             "type": [
               "null",
               "string"
@@ -15766,6 +16056,9 @@
             "example": "completed"
           },
           "symbol": {
+            "examples": [
+              "\uD83C\uDFE1"
+            ],
             "type": [
               "null",
               "string"
@@ -17318,6 +17611,9 @@
             "x-client-original-format": "email"
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -17326,6 +17622,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -17334,6 +17633,9 @@
             "example": "Doe"
           },
           "pictureUrl": {
+            "examples": [
+              "https://example.com/picture.jpg"
+            ],
             "type": [
               "null",
               "string"
@@ -17457,6 +17759,9 @@
             "x-client-original-format": "email"
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -17465,6 +17770,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -17473,6 +17781,9 @@
             "example": "Doe"
           },
           "pictureUrl": {
+            "examples": [
+              "https://example.com/picture.jpg"
+            ],
             "type": [
               "null",
               "string"
@@ -17729,6 +18040,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -17775,6 +18089,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -17888,6 +18205,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -17934,6 +18254,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -18047,6 +18370,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -18093,6 +18419,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -18207,6 +18536,9 @@
             "example": "OR1223abc"
           },
           "label": {
+            "examples": [
+              "my webhook label"
+            ],
             "type": [
               "null",
               "string"
@@ -18253,6 +18585,9 @@
             "example": "2022-01-01T00:00:00Z"
           },
           "deletedAt": {
+            "examples": [
+              "2022-01-01T00:00:00Z"
+            ],
             "type": [
               "null",
               "string"
@@ -20098,6 +20433,9 @@
             "example": 10.123456
           },
           "identifier": {
+            "examples": [
+              "\u002B19876543210"
+            ],
             "type": [
               "null",
               "string"
@@ -20106,6 +20444,9 @@
             "example": "\u002B19876543210"
           },
           "userId": {
+            "examples": [
+              "US123abc"
+            ],
             "pattern": "^US(.*)$",
             "type": [
               "null",
@@ -20231,6 +20572,9 @@
             "example": "company email"
           },
           "value": {
+            "examples": [
+              "abc@example.com"
+            ],
             "type": [
               "null",
               "string"
@@ -20256,6 +20600,9 @@
             "example": "company phone"
           },
           "value": {
+            "examples": [
+              "\u002B12345678901"
+            ],
             "type": [
               "null",
               "string"
@@ -20277,6 +20624,9 @@
         "type": "object",
         "properties": {
           "company": {
+            "examples": [
+              "Quo"
+            ],
             "type": [
               "null",
               "string"
@@ -20291,6 +20641,9 @@
             }
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -20299,6 +20652,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -20313,6 +20669,9 @@
             }
           },
           "role": {
+            "examples": [
+              "Sales"
+            ],
             "type": [
               "null",
               "string"
@@ -20356,6 +20715,9 @@
         "type": "object",
         "properties": {
           "company": {
+            "examples": [
+              "Quo"
+            ],
             "type": [
               "null",
               "string"
@@ -20370,6 +20732,9 @@
             }
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -20378,6 +20743,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -20392,6 +20760,9 @@
             }
           },
           "role": {
+            "examples": [
+              "Sales"
+            ],
             "type": [
               "null",
               "string"
@@ -20435,6 +20806,9 @@
         "type": "object",
         "properties": {
           "company": {
+            "examples": [
+              "Quo"
+            ],
             "type": [
               "null",
               "string"
@@ -20449,6 +20823,9 @@
             }
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -20457,6 +20834,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -20471,6 +20851,9 @@
             }
           },
           "role": {
+            "examples": [
+              "Sales"
+            ],
             "type": [
               "null",
               "string"
@@ -20518,6 +20901,9 @@
             "example": "company email"
           },
           "value": {
+            "examples": [
+              "info@openphone.com"
+            ],
             "type": [
               "null",
               "string"
@@ -20551,6 +20937,9 @@
             "example": "company phone"
           },
           "value": {
+            "examples": [
+              "\u002B15555555555"
+            ],
             "type": [
               "null",
               "string"
@@ -20580,6 +20969,9 @@
         "type": "object",
         "properties": {
           "company": {
+            "examples": [
+              "Quo"
+            ],
             "type": [
               "null",
               "string"
@@ -20594,6 +20986,9 @@
             }
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -20602,6 +20997,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -20616,6 +21014,9 @@
             }
           },
           "role": {
+            "examples": [
+              "Sales"
+            ],
             "type": [
               "null",
               "string"
@@ -20934,6 +21335,9 @@
             "x-client-original-format": "email"
           },
           "firstName": {
+            "examples": [
+              "John"
+            ],
             "type": [
               "null",
               "string"
@@ -20942,6 +21346,9 @@
             "example": "John"
           },
           "lastName": {
+            "examples": [
+              "Doe"
+            ],
             "type": [
               "null",
               "string"
@@ -22306,6 +22713,9 @@
             "example": "company email"
           },
           "value": {
+            "examples": [
+              "abc@example.com"
+            ],
             "type": [
               "null",
               "string"
@@ -22339,6 +22749,9 @@
             "example": "company phone"
           },
           "value": {
+            "examples": [
+              "\u002B12345678901"
+            ],
             "type": [
               "null",
               "string"
@@ -22372,6 +22785,9 @@
             "example": "company email"
           },
           "value": {
+            "examples": [
+              "abc@example.com"
+            ],
             "type": [
               "null",
               "string"
@@ -22405,6 +22821,9 @@
             "example": "company phone"
           },
           "value": {
+            "examples": [
+              "\u002B12345678901"
+            ],
             "type": [
               "null",
               "string"
@@ -22438,6 +22857,9 @@
             "example": "company email"
           },
           "value": {
+            "examples": [
+              "abc@example.com"
+            ],
             "type": [
               "null",
               "string"
@@ -22471,6 +22893,9 @@
             "example": "company phone"
           },
           "value": {
+            "examples": [
+              "\u002B12345678901"
+            ],
             "type": [
               "null",
               "string"
@@ -22504,6 +22929,9 @@
             "example": "company email"
           },
           "value": {
+            "examples": [
+              "abc@example.com"
+            ],
             "type": [
               "null",
               "string"
@@ -22537,6 +22965,9 @@
             "example": "company phone"
           },
           "value": {
+            "examples": [
+              "\u002B12345678901"
+            ],
             "type": [
               "null",
               "string"
@@ -31363,10 +31794,16 @@
         }
       },
       "GetCallRecordingsV1200ResponseDataItemStatus": {
+        "examples": [
+          "completed"
+        ],
         "description": "The current status of the call recording.",
         "example": "completed",
         "anyOf": [
           {
+            "examples": [
+              "completed"
+            ],
             "enum": [
               "absent",
               "completed",
@@ -45340,6 +45777,9 @@
           "x-client-original-format": "email"
         },
         "firstName": {
+          "examples": [
+            "John"
+          ],
           "type": [
             "null",
             "string"
@@ -45348,6 +45788,9 @@
           "example": "John"
         },
         "lastName": {
+          "examples": [
+            "Doe"
+          ],
           "type": [
             "null",
             "string"
