@@ -2,7 +2,7 @@
   "descriptionHash": "ED2A20A38AD5ECE961F18A36848ABDD2460D19FBC45C897CCBCCCE583C8032C96FDB4D99007B9AAB33592F9FC6860D7ED4CD0FEC52107EB5DFD122589C351D4A",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "QuoOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Quo.OpenApiClient",
